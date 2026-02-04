@@ -10,8 +10,6 @@ ISBN 10: **0-13-476684-9**
 ISBN 13: **978-0-13-476364-4**
 ISBN 10: **0-13-476364-5**
 
----
-
 ## Contribution Guide
 Just ensure you are following the naming convention for filenames: `BeginningChapter#-BeginningSection#_EndChapter#-EndSection#_Variant(Optional).apkg`
 
